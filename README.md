@@ -1,7 +1,6 @@
 # Pack Opening Prototype
 
-Triumph-style **3D mystery pack opening** for web (React + Three.js). Built for client discovery / milestone 1 demo.
-
+Triumph-style **3D mystery pack opening** for web (React + Three.js). Built for client discovery .
 ## Run locally
 
 ```bash
@@ -31,11 +30,11 @@ No env vars required for this prototype. WebGL runs in the browser over HTTPS on
 
 ## Flow
 
-1. **Select** — horizontal row of 3 packs (2D); left/right arrows or tap a pack.
+1. **Select** — horizontal row of 3 packs ; left/right arrows or tap a pack.
 2. **Open** — lightweight 3D open animation only (no carousel WebGL).
 3. **Revealed** — rarity overlay; choose another pack.
 
-## Adding a new pack (no new 3D work)
+## Adding a new pack 
 
 1. Export pack artwork as PNG or SVG (~512×768, front face).
 2. Add an entry in `src/data/packs.ts`:
@@ -61,18 +60,3 @@ Mount `App` or reuse `PackSelector` + `OpeningScene`. Pass API card data into `o
 - `@react-three/fiber`, `@react-three/drei`, Three.js
 - Zustand for flow state
 
-## Next polish (milestone 2+)
-
-- GLB pack models with animated rig (lid tear, foil peel)
-- Sound design + haptics
-- Server-driven card payload + rarity VFX tiers
-- Mobile performance pass (instancing, texture compression KTX2)
-- Preload assets; reduce layout shift
-
-## Asset checklist for designer
-
-| Asset | Size | Notes |
-|-------|------|--------|
-| Pack front | 1024×1536 PNG | Safe zone center 70% |
-| Card front | 1024×1434 PNG | Rarity border baked or separate |
-| Optional env map | HDR | Studio lighting |
